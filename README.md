@@ -5,7 +5,7 @@
 ### Shipped
 
 - **PowerStar 2.0 at Huawei Bangladesh** — led the rollout across Robi Axiata's entire national network, pilot to permanent, reaching a measured **7.79% reduction in network-wide power consumption**. Four Galloping Horse Awards.
-- **[RAISE-Me](https://https://raiseme.io/) at D-Ready** — sole developer and technical lead of a four-agent LLM platform: CV parsing, an AI tutor with rubric-based assessment, orchestration across OpenAI, Anthropic and Gemini models, and employer matching. Retrieval over vector databases, real-time voice, and responsible-AI governance aligned to ISO/IEC 42001 and the EU AI Act.
+- **[RAISE-Me](https://raiseme.io/) at D-Ready** — sole developer and technical lead of a four-agent LLM platform: CV parsing, an AI tutor with rubric-based assessment, orchestration across OpenAI, Anthropic and Gemini models, and employer matching. Retrieval over vector databases, real-time voice, and responsible-AI governance aligned to ISO/IEC 42001 and the EU AI Act.
 
 ### Published
 
