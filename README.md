@@ -1,36 +1,39 @@
-## Ahnaf Samin
+### Ahnaf Samin
 
-**AI Engineer at D-Ready (UK)**, working remotely from Dhaka. Three peer-reviewed papers in deep learning, and a model that ran in production across a national telecom network. I work where the hard part is knowing whether the result is real.
+AI engineer in Dhaka. I build LLM and agent systems from the first API call to the deployed product, and I care a lot about measuring whether they actually work. Before that I spent close to two years at Huawei putting forecasting and analytics to work on a national telecom network. I also publish deep learning research.
 
-### Shipped
+<br>
 
-- **PowerStar 2.0 at Huawei Bangladesh** — led the rollout across Robi Axiata's entire national network, pilot to permanent, reaching a measured **7.79% reduction in network-wide power consumption**. Four Galloping Horse Awards.
-- **[RAISE-Me](https://raiseme.io/) at D-Ready** — sole developer and technical lead of a four-agent LLM platform: CV parsing, an AI tutor with rubric-based assessment, orchestration across OpenAI, Anthropic and Gemini models, and employer matching. Retrieval over vector databases, real-time voice, and responsible-AI governance aligned to ISO/IEC 42001 and the EU AI Act.
+**Work**
 
-### Published
+| | |
+|---|---|
+| **[RAISE-Me](https://raiseme.io/)**<br>D-Ready (UK, remote) | Sole developer and technical lead of a four-agent platform for skills assessment, tutoring and hiring. Routing across OpenAI, Anthropic and Gemini, retrieval over Postgres with pgvector, real-time voice, and an evaluation harness that catches bad output before release. |
+| **PowerStar 2.0**<br>Huawei Bangladesh | Project lead for the rollout across most of Robi Axiata's national network, from a year-long trial to permanent use, at a measured 7.79% energy saving. Four Galloping Horse Awards. |
 
-- **Hybrid deep learning for smart grid SCADA intrusion detection** — *Scientific Reports*, 2026. First author. CNN-Transformer-BiGRU with mutual-information feature selection and ADASYN; 0.94 ROC-AUC on the MSU power-system benchmark.
-  [doi:10.1038/s41598-026-70577-4](https://doi.org/10.1038/s41598-026-70577-4)
+<br>
 
-- **PruDensNet: a parameter-efficient depthwise-separable CNN for MRI-based brain tumour classification** — *Frontiers in Medicine*, 2026. I conceived the architecture and led the study. 96.05% on four classes with 1.46M parameters, under a patient-level split rather than the slice-level splits the field usually reports.
-  [doi:10.3389/fmed.2026.1743015](https://doi.org/10.3389/fmed.2026.1743015)
+**Projects**
 
-- **Emoji-Infused Bengali Sarcasm and Offensive Language Analysis** — *ICCIT 2025 (IEEE)*. First author, from my undergraduate thesis. mBERT reached 97.82% on sarcasm under K-fold. Released alongside **AUST-Sarc**, a public 2,649-sentence emoji-aware Bangla corpus.
-  [doi:10.1109/ICCIT68739.2025.11491479](https://doi.org/10.1109/ICCIT68739.2025.11491479) ·
-  [dataset](https://doi.org/10.17632/7ryvn5gw88.2)
+| Repo | What it is | Built with |
+|---|---|---|
+| [invoice-document-intelligence](https://github.com/saminista7/invoice-document-intelligence) | Reads invoices end to end: OCR, LLM field extraction, validation rules, search and a review screen. 64 tests. | FastAPI, Next.js, pgvector, Redis |
+| [onneshx-credit-risk-rating](https://github.com/saminista7/onneshx-credit-risk-rating) | Pulls numbers out of scanned financial statements, has an analyst check them, then scores 16 ratios into a credit rating. | FastAPI, PaddleOCR, YOLOv8, React |
+| [k8s-zero-downtime-delivery](https://github.com/saminista7/k8s-zero-downtime-delivery) | A pipeline that deploys to a real Kubernetes cluster and proves rollouts drop no requests, and that a broken release rolls back on its own. | Helm, kind, GitHub Actions |
+| [quran-ustaad](https://github.com/saminista7/quran-ustaad) | Tap a word of the Quran to hear it and see which tajweed rules apply. Early prototype. | Python |
+| [asr-evaluation-system](https://github.com/saminista7/asr-evaluation-system) | Repeatable benchmarking of speech recognition models on Bangla and English. | Python, Hugging Face |
+| [enf-timestamp-forensics](https://github.com/saminista7/enf-timestamp-forensics) | Reads open power grid frequency data and matches recordings against it to estimate when they were made. | Python, NumPy |
 
-### Stack
+<br>
 
-**Languages** Python (primary) · TypeScript / JavaScript · SQL · Java · C / C++
-**ML & DL** PyTorch · TensorFlow · Keras · scikit-learn · CNNs, transformers, BiGRU, transfer learning
-**LLM & agents** multi-agent orchestration · RAG · FAISS · ChromaDB · LangChain · Hugging Face · LLM evaluation
-**Data & infra** pandas · NumPy · PostgreSQL · MySQL · MongoDB · FastAPI · Docker · GCP · Git
+**Papers**
 
-### Links
+- **Hybrid deep learning for smart grid SCADA intrusion detection.** *Scientific Reports*, 2026. First author. [paper](https://doi.org/10.1038/s41598-026-70577-4) · [code](https://github.com/saminista7/scada-intrusion-detection)
+- **PruDensNet, a small CNN for brain tumour MRI classification.** *Frontiers in Medicine*, 2026. I designed the architecture. 96.05% on four classes with 1.46M parameters, on a patient-level split. [paper](https://doi.org/10.3389/fmed.2026.1743015) · [code](https://github.com/saminista7/prudensnet-brain-tumour-mri)
+- **Emoji-infused Bengali sarcasm and offensive language analysis.** *IEEE ICCIT*, 2025. First author, with the public AUST-Sarc dataset. [paper](https://doi.org/10.1109/ICCIT68739.2025.11491479) · [dataset](https://doi.org/10.17632/7ryvn5gw88.2)
 
-[Portfolio](https://ahnaf-samin.vercel.app/) ·
-[ORCID](https://orcid.org/0009-0004-1047-6632) ·
-[Google Scholar](https://scholar.google.com/citations?user=47pPaFUAAAAJ) ·
-[LinkedIn](https://www.linkedin.com/in/ahnafsaminbd7/)
+<br>
 
-Currently seeking a fully funded graduate place for Fall 2027 in medical imaging AI, trustworthy and reproducible ML, or low-resource NLP.
+**Tools I use most:** Python, TypeScript, FastAPI, Next.js, PostgreSQL, Docker, GCP, PyTorch, scikit-learn, LangChain.
+
+[Portfolio](https://ahnaf-samin-portfolio.vercel.app) · [Research](https://ahnaf-samin.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ahnafsaminbd7/) · [Google Scholar](https://scholar.google.com/citations?user=47pPaFUAAAAJ) · ahnaf.samin7@gmail.com
